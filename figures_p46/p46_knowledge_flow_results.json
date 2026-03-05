@@ -1,0 +1,24 @@
+{
+  "snap_network": {
+    "source": "SNAP email-Eu-core \u2014 Leskovec & Mcauley 2007 PKDD; doi:10.1007/978-3-540-74976-9_52",
+    "n_nodes": 1005,
+    "n_edges": 25571,
+    "mean_degree": 50.88756218905473,
+    "max_degree": 546
+  },
+  "sna_metrics": {
+    "source": "Brewe et al. 2012 Phys Rev ST Phys Educ Res 8:010101; Latora & Marchiori 2001 Phys Rev Lett 87:198701",
+    "mean_clustering_coefficient": 0.44185407673147986,
+    "power_law_gamma": 0.843119033974608,
+    "n_hub_nodes": 11,
+    "avg_path_length_published": 2.6,
+    "global_efficiency": 0.3846153846153846,
+    "knowledge_diffusion_R0": 50.88756218905473
+  },
+  "dept_silos": {
+    "source": "Leskovec 2007 PKDD email-Eu-core department labels",
+    "cross_department_fraction": 0.5487,
+    "silo_index_percent": 45.13,
+    "n_departments": 42
+  }
+}
