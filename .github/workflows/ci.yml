@@ -1,4 +1,5 @@
 name: CI
+
 on:
   push:
     branches: [ "main" ]
@@ -37,10 +38,12 @@ jobs:
 
       - name: Run pytest with coverage
         run: |
-          pytest --cov=. --cov-report=xml || { rc=$?; if [ $rc -eq 5 ]; then echo "No tests collected"; exit 0; else exit $rc; fi; }
+          pytest --cov=. --cov-branch --cov-report=xml || { rc=$?; if [ $rc -eq 5 ]; then echo "No tests collected"; exit 0; else exit $rc; fi; }
         continue-on-error: false
 
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v4
+      - name: Upload coverage reports to Codecov
+        uses: codecov/codecov-action@v5
         with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          slug: Runtime-Slayers/University-Knowledge-Flow-Network-Social-Network-Analysis
           fail_ci_if_error: false
